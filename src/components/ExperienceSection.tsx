@@ -32,7 +32,7 @@ export default function ExperienceSection() {
         {experiences.map((experience, index) => {
           const isOpen = activeIndex === index;
           const isCurrent = experience.period.includes("Present");
-          const isMidota = experience.company.startsWith("Midota");
+          const isMidota = experience.company.startsWith("MIDOTA");
           const relatedProjects = projects.filter(
             (project) => project.company === experience.company,
           );

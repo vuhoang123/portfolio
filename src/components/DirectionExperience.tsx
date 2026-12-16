@@ -7,6 +7,7 @@ import "../app/design-study/experience.css";
 
 export default function DirectionExperience() {
   const chatMeeting = additionalWork.find((work) => work.title === "Chat Meeting");
+  const flyCorp = additionalWork.find((work) => work.title === "Fly Corp (TODC)");
 
   return (
     <section
@@ -29,7 +30,7 @@ export default function DirectionExperience() {
 
       <div className="direction-career-chapters">
         {experiences.map((experience, index) => {
-          const isMidota = experience.company.startsWith("Midota");
+          const isMidota = experience.company.startsWith("MIDOTA");
           const isCurrent = experience.period.includes("Present");
           const relatedProjects = projects.filter(
             (project) => project.company === experience.company,
@@ -94,6 +95,14 @@ export default function DirectionExperience() {
                       <p className="direction-career-note-label">Project role / Chat Meeting</p>
                       <h4 className="direction-career-note-heading">Web Developer &amp; Team Leader</h4>
                       <p>{chatMeeting.description}</p>
+                    </aside>
+                  )}
+
+                  {isCurrent && flyCorp && (
+                    <aside className="direction-career-team-note" aria-label="Fly Corp project context">
+                      <p className="direction-career-note-label">Also at The One Digi Corp</p>
+                      <h4 className="direction-career-note-heading"><a href={flyCorp.href} target="_blank" rel="noreferrer">{flyCorp.title} <ArrowUpRight size={18} aria-hidden="true" /></a></h4>
+                      <p>{flyCorp.description}</p>
                     </aside>
                   )}
 

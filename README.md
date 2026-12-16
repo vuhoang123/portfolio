@@ -35,6 +35,8 @@ The build also runs `scripts/normalize-static-segments.mjs`. It adds the dot-sep
 - `src/components/DirectionExperience.tsx`, `src/app/design-study/experience.css`: always-visible employment chapters.
 - `src/components/DirectionMotion.tsx`, `src/app/design-study/motion.css`: progressive scroll reveals, pointer tilt, magnetic buttons, and preview parallax.
 - `src/lib/projects.ts`: case studies, employment history, and skills.
+- `src/lib/projects.ts` also supplies the Smart Text-Cycle demo and Shorts Factory prototype shown above About, with scope, technologies and source links. Fly Corp (TODC) appears within The One Digi Corp experience.
+- `public/Hoang_Anh_Vu_CV_2026.pdf`: current CV, available through native download links in About and the shared footer.
 - `src/app/work/[slug]/page.tsx`: individual case study layout.
 - `src/app/globals.css`: responsive styles, colors, and typography.
 - `src/app/home.css`: spatial hero and interactive artwork controls.

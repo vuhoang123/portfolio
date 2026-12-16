@@ -1,14 +1,14 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowDownToLine, ArrowLeft, ArrowUpRight } from "lucide-react";
 import HeroExperience from "@/components/HeroExperience";
 import DirectionExperience from "@/components/DirectionExperience";
 import DirectionMotion from "@/components/DirectionMotion";
 import { TechLabel } from "@/components/TechIcon";
 import TechMarquee from "@/components/TechMarquee";
 import { StudioHeader, StudioFooter } from "@/components/StudioChrome";
-import { additionalWork, projects } from "@/lib/projects";
+import { additionalWork, personalProjects, projects } from "@/lib/projects";
 
 const projectScopes: Record<string, string> = {
   evisa: "Admin order management, database development, and configurable website content.",
@@ -19,7 +19,9 @@ const projectScopes: Record<string, string> = {
 
 const tools = [
   { title: "Interfaces", stack: ["React", "Next.js", "Vue 2 / 3"], description: "Customer-facing websites and practical reporting interfaces." },
-  { title: "Operations", stack: ["PHP", "Laravel", "MySQL"], description: "Admin systems, order management, and configurable public content." },
+  { title: "Operations", stack: ["Laravel", "Inertia.js", "MySQL"], description: "React and Inertia.js admin portals for orders and configurable website content, backed by Laravel." },
+  { title: "Mobile", stack: ["React Native", "Expo", "TypeScript"], description: "Role-based mobile workflows, camera and QR interactions connected to a Laravel API." },
+  { title: "AI-assisted development", stack: ["GPT", "Claude"], description: "I use GPT and Claude for solution design, implementation, debugging, refactoring, code review and testing." },
 ];
 
 export default function StudioHome({ preview = false }: { preview?: boolean }) {
@@ -37,7 +39,7 @@ export default function StudioHome({ preview = false }: { preview?: boolean }) {
       <main id="main" tabIndex={-1}>
       <section className="direction-hero direction-container" aria-labelledby="direction-hero-title">
         <div className="direction-hero-meta">
-          <span className="direction-identity">Hoàng Anh Vũ<strong>Frontend / Full-stack Engineer</strong></span>
+          <span className="direction-identity">Hoàng Anh Vũ<strong>Full-stack Developer</strong></span>
         </div>
         <div className="direction-hero-composition">
           <div className="direction-hero-copy">
@@ -79,13 +81,45 @@ export default function StudioHome({ preview = false }: { preview?: boolean }) {
         </div>
       </section>
 
+      <section id="personal-projects" className="direction-more direction-container" aria-labelledby="personal-projects-title">
+        <div className="direction-more-heading" data-motion-reveal>
+          <span className="direction-eyebrow">Personal projects / Selected GitHub work</span>
+          <h2 id="personal-projects-title">Built beyond work.</h2>
+        </div>
+        <div className="direction-more-grid">
+          {personalProjects.map((project, index) => (
+            <article className="direction-more-card" key={project.title} data-motion-reveal style={{ "--reveal-delay": `${index * 90}ms` } as CSSProperties}>
+              <span className="direction-eyebrow">{project.label}</span>
+              <h3>{project.title}</h3>
+              <p>{project.description}</p>
+              <div className="direction-personal-stack" aria-label={`${project.title} technologies`}>
+                {project.stack.map((name) => <TechLabel key={name} name={name} iconSize={16} />)}
+              </div>
+              <ul className="direction-personal-contributions">
+                {project.contributions.map((contribution) => <li key={contribution}>{contribution}</li>)}
+              </ul>
+              <div className="direction-personal-links">
+                {project.links.map((link) => (
+                  <a className="direction-more-cta" key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`${project.title}: ${link.label} (opens in a new tab)`}>
+                    {link.label}<ArrowUpRight size={17} aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section id="about" className="direction-about" aria-labelledby="direction-about-title">
         <div className="direction-container">
           <div className="direction-about-intro" data-motion-reveal>
             <h2 id="direction-about-title">A good interface<br />goes <em>deeper.</em></h2>
             <div className="direction-about-bottom">
-              <p>I like understanding how a product works, from what a user sees to how a team manages it. My work connects frontend craft with the everyday systems behind the screen.</p>
-              <a className="direction-about-repository" href="https://github.com/vuhoang123" target="_blank" rel="noreferrer">Explore my GitHub <ArrowUpRight size={22} aria-hidden="true" /></a>
+              <p>I’m a full-stack developer with 4+ years of experience building customer-facing platforms, admin portals and integrated APIs with Next.js, React, Vue and Laravel. On Chat Meeting, I also coordinated team tasks and delivery. My personal projects extend that work into mobile apps and background video workflows.</p>
+              <div className="direction-about-links">
+                <a className="direction-about-repository" href="/Hoang_Anh_Vu_CV_2026.pdf" download>Download CV <ArrowDownToLine size={20} aria-hidden="true" /></a>
+                <a className="direction-about-repository" href="https://github.com/vuhoang123" target="_blank" rel="noreferrer">Explore my GitHub <ArrowUpRight size={22} aria-hidden="true" /></a>
+              </div>
             </div>
           </div>
           <div className="direction-capabilities">

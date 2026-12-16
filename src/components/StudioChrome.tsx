@@ -114,6 +114,7 @@ export function StudioFooter() {
           <div>
             <a href="https://github.com/vuhoang123" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
             <a href="https://www.linkedin.com/in/hoanganhvu2405/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14} aria-hidden="true" /></a>
+            <a href="/Hoang_Anh_Vu_CV_2026.pdf" download>Download CV <ArrowUpRight size={14} aria-hidden="true" /></a>
             <a href="#main">Back to top <ArrowUpRight size={14} aria-hidden="true" /></a>
           </div>
         </div>

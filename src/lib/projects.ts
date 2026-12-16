@@ -46,9 +46,9 @@ export const projects: Project[] = [
     number: "01",
     title: "Global eVisa",
     category: "Full-stack / Admin systems",
-    role: "Full-stack Engineer",
+    role: "Full-stack Developer",
     company: "The One Digi Corp",
-    stack: ["Next.js", "Laravel"],
+    stack: ["Next.js", "Laravel", "React", "Inertia.js"],
     description:
       "Customer order management and editable public content for an online visa-services website.",
     headline: "From customer submissions to internal operations.",
@@ -59,7 +59,7 @@ export const projects: Project[] = [
       "The public Global eVisa website, introducing its online visa services.",
     accent: "#A7B8FF",
     context:
-      "Global eVisa connects a customer-facing visa-services website with an admin system for orders and website content.",
+      "Global eVisa connects a Next.js visa-services website with a dedicated React, Inertia.js and Laravel admin portal for orders and website content.",
     contributions: [
       "Built the database and set up the project.",
       "Developed admin order management using information submitted through customer application forms.",
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     title: "VALQUA SPM",
     category: "Frontend / Industrial software",
     role: "Frontend Developer",
-    company: "Midota.,CO LTD",
+    company: "MIDOTA Software Company",
     stack: ["Vue 2", "Vue 3", "TypeScript", "Vuex", "Bootstrap", "SCSS"],
     description:
       "Vue frontend modules for daily equipment reports, OCR-assisted input, and flange reporting.",
@@ -118,9 +118,9 @@ export const projects: Project[] = [
     number: "03",
     title: "Vietnam Sky Service",
     category: "Full-stack / Service website",
-    role: "Full-stack Engineer",
+    role: "Full-stack Developer",
     company: "The One Digi Corp",
-    stack: ["Next.js", "Laravel"],
+    stack: ["Next.js", "Laravel", "React", "Inertia.js"],
     description:
       "A customer-facing website for airport and travel services, with substantial full-stack participation.",
     headline: "An entry point to airport and travel services.",
@@ -151,7 +151,7 @@ export const projects: Project[] = [
     number: "04",
     title: "Global Offshore",
     category: "Frontend / Corporate services",
-    role: "Full-stack Engineer / UI contribution",
+    role: "Full-stack Developer / UI contribution",
     company: "The One Digi Corp",
     stack: ["Next.js", "Laravel"],
     description:
@@ -176,7 +176,7 @@ export const projects: Project[] = [
     outcome:
       "Delivered UI work for the public corporate-services website as part of the development team.",
     scopeNote:
-      "Although my company role was Full-stack Engineer, my contribution to this project focused primarily on the UI.",
+      "My company role was Full-stack Developer; my contribution to this project focused primarily on the UI.",
   },
 ];
 
@@ -187,16 +187,16 @@ export function getProjectBySlug(slug: string): Project | undefined {
 export const experiences: Experience[] = [
   {
     company: "The One Digi Corp",
-    role: "Full-stack Engineer",
+    role: "Full-stack Developer",
     period: "Dec 2025 - Present",
     description: [
-      "Build customer-facing websites and admin systems with Next.js and Laravel.",
-      "Contribute to Global eVisa, Vietnam Sky Service, and Global Offshore.",
+      "Build Next.js websites and dedicated React, Inertia.js and Laravel admin portals across four web platforms.",
+      "Contribute to Global eVisa, Vietnam Sky Service, Global Offshore, and Fly Corp (TODC).",
       "For Global eVisa, develop the database, project setup, admin order management, and configurable public content.",
     ],
   },
   {
-    company: "Midota.,CO LTD",
+    company: "MIDOTA Software Company",
     role: "Web Developer",
     period: "Oct 2022 - Dec 2025",
     description: [
@@ -208,6 +208,13 @@ export const experiences: Experience[] = [
 ];
 
 export const additionalWork: AdditionalWork[] = [
+  {
+    title: "Fly Corp (TODC)",
+    description:
+      "A travel platform for flight search, visa and related services, developed within the team at The One Digi Corp.",
+    stack: [],
+    href: "https://todc.site/vi",
+  },
   {
     title: "Chat Meeting",
     description:
@@ -223,14 +230,50 @@ export const additionalWork: AdditionalWork[] = [
   },
 ];
 
+export const personalProjects = [
+  {
+    title: "Smart Text-Cycle",
+    label: "Personal project / Book circulation demo",
+    description:
+      "A book-circulation demo connecting a Laravel API and admin with a React Native / Expo mobile app.",
+    stack: ["Laravel", "React Native", "Expo", "TypeScript", "PostgreSQL"],
+    contributions: [
+      "Role-based student and admin workflows for book contributions, review and pickup scheduling.",
+      "QR handover and a points ledger connect the physical book exchange with application records.",
+    ],
+    links: [
+      { label: "API & admin source", href: "https://github.com/vuhoang123/text-cycle-ueh" },
+      { label: "Mobile source", href: "https://github.com/vuhoang123/text-cycle-ueh-mobile" },
+    ],
+  },
+  {
+    title: "Shorts Factory",
+    label: "Personal project / Video workflow prototype",
+    description:
+      "A video workflow prototype that turns reviewed content into rendered MP4 output, with optional OpenAI adapters.",
+    stack: ["Next.js", "Node.js", "PostgreSQL", "Redis", "BullMQ", "Remotion"],
+    contributions: [
+      "Redis / BullMQ queues run background video jobs; PostgreSQL stores workflow state.",
+      "Remotion renders MP4 output for human review. Live social publishing is outside the current prototype.",
+    ],
+    links: [
+      { label: "Explore the source", href: "https://github.com/vuhoang123/short-factory" },
+    ],
+  },
+];
+
 export const skillGroups: SkillGroup[] = [
   {
     label: "Frontend",
-    items: ["React", "Next.js", "Vue 2 / 3", "JavaScript", "TypeScript"],
+    items: ["React", "Next.js", "Vue 2 / 3", "Inertia.js", "JavaScript", "TypeScript"],
+  },
+  {
+    label: "Mobile",
+    items: ["React Native", "Expo"],
   },
   {
     label: "Backend & data",
-    items: ["PHP", "Laravel", "MySQL", "WebSocket"],
+    items: ["PHP", "Laravel", "Node.js", "MySQL", "PostgreSQL", "Redis", "BullMQ", "WebSocket"],
   },
   {
     label: "Application work",
@@ -247,6 +290,7 @@ export const skillGroups: SkillGroup[] = [
       "Vuex",
       "Redux / Redux Toolkit",
       "Git",
+      "GitHub Actions",
       "Docker",
       "Postman",
       "Figma",
@@ -260,5 +304,9 @@ export const skillGroups: SkillGroup[] = [
       "Project task coordination",
       "Technical documentation in English",
     ],
+  },
+  {
+    label: "AI-assisted development",
+    items: ["GPT", "Claude", "Solution design", "Code review", "Testing"],
   },
 ];

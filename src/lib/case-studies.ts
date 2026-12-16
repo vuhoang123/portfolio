@@ -26,7 +26,7 @@ export const caseStudies: Record<string, CaseStudyPresentation> = {
   evisa: {
     depth: "module",
     scopeHeading: "From a customer form to an admin workflow.",
-    scopeIntro: "Order management was my largest module in this Next.js and Laravel project. My full-stack scope also covered the database, project setup and editable website content.",
+    scopeIntro: "Order management was my largest module in this project, connecting a Next.js website with a React, Inertia.js and Laravel admin portal. My full-stack scope also covered the database, project setup and editable website content.",
     modules: [],
     implementation: {
       title: "The information behind an order.",
@@ -52,7 +52,7 @@ export const caseStudies: Record<string, CaseStudyPresentation> = {
   skyservice: {
     depth: "summary",
     scopeHeading: "A substantial full-stack contribution.",
-    scopeIntro: "I worked on a substantial portion of this team-built Next.js and Laravel website, as a Full-stack Engineer at The One Digi Corp.",
+    scopeIntro: "I worked on a substantial portion of this team-built platform as a Full-stack Developer at The One Digi Corp. The public website uses Next.js; the dedicated admin portal uses React, Inertia.js and Laravel.",
     modules: [],
     flowHeading: "From service discovery to an enquiry.",
     flowIntro: "The public experience helps travelers explore airport and travel services before sharing their trip details.",
@@ -91,7 +91,7 @@ export const caseStudies: Record<string, CaseStudyPresentation> = {
   offshore: {
     depth: "summary",
     scopeHeading: "A focus on the public interface.",
-    scopeIntro: "I implemented UI work for the corporate-services website within the team's Next.js and Laravel application. My company role was Full-stack Engineer; this project contribution was primarily UI.",
+    scopeIntro: "I implemented UI work for the corporate-services website within the team's Next.js and Laravel application. My company role was Full-stack Developer; this project contribution was primarily UI.",
     modules: [],
     flowHeading: "An entry point to corporate services.",
     flowIntro: "Visitors use the website to explore international company-formation services and find contact options.",

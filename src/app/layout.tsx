@@ -20,18 +20,20 @@ export const metadata: Metadata = {
     "https://hoang-anh-vu-portfolio.quiet-crane-9559.chatgpt.site",
   ),
   title: {
-    default: "Hoàng Anh Vũ — Full-stack Engineer",
+    default: "Hoàng Anh Vũ — Full-stack Developer",
     template: "%s — Hoàng Anh Vũ",
   },
   description:
-    "Customer-facing interfaces, admin systems, and enterprise applications. Selected work by Hoàng Anh Vũ, a full-stack engineer based in Ho Chi Minh City.",
+    "Full-stack developer with 4+ years of experience in Next.js, React, Vue and Laravel. Explore web platforms, admin portals, mobile demos and video workflow prototypes by Hoàng Anh Vũ.",
   keywords: [
     "Hoang Anh Vu",
-    "Full-stack Engineer",
+    "Full-stack Developer",
     "Frontend Developer",
     "Next.js",
     "Laravel",
     "Vue",
+    "React Native",
+    "Inertia.js",
   ],
   openGraph: {
     title: "Hoàng Anh Vũ — Interfaces & Systems",

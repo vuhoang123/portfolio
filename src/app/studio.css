@@ -83,6 +83,12 @@
 .direction-more-card h3 { display: flex; align-items: center; justify-content: space-between; font-size: 29px; font-weight: 550; letter-spacing: -.04em; margin-block: 15px; }
 .direction-more-card p { font-size: 17px; line-height: 1.75; color: #596453; max-width: 550px; }
 .direction-more-cta { display: inline-flex; align-items: center; gap: 14px; font-size: 15px; margin-top: 22px; }
+.direction-personal-stack { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 20px; font-size: 14px; }
+.direction-personal-contributions { list-style: disc; padding-left: 20px; margin-top: 20px; font-size: 16px; line-height: 1.75; }
+.direction-personal-contributions li + li { margin-top: 10px; }
+.direction-personal-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.direction-personal-links a { border-bottom: 1px solid currentColor; padding-bottom: 6px; }
+.direction-about-links { display: flex; flex-direction: column; align-items: start; flex-shrink: 0; }
 .direction-more-link svg { transition: transform 350ms var(--direction-ease); }
 .direction-more-link:is(:hover, :focus-visible) h3 { color: #2858ff; }
 .direction-more-link:is(:hover, :focus-visible) svg { transform: translate(4px, -4px); }

@@ -4,6 +4,7 @@ import TechMarqueeMotion from "@/components/TechMarqueeMotion";
 const toolkit = [
   "React", "Next.js", "Vue.js", "TypeScript", "JavaScript", "Laravel", "PHP",
   "MySQL", "Redux", "Docker", "Git", "SCSS", "Postman", "Figma",
+  "Inertia.js", "React Native", "Expo", "Node.js", "PostgreSQL", "Redis",
 ];
 
 export default function TechMarquee() {
